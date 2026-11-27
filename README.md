@@ -1,37 +1,16 @@
 # Furkan Patır
 
-**Software Engineer | .NET & Backend Development**
+Software Engineering graduate from Fırat University, focused on .NET, backend development, relational databases, and software architecture.
 
-## About Me
+[LinkedIn](https://linkedin.com/in/furkan-patir)
 
-Software Engineering graduate from Fırat University, focused on backend development, relational databases, and software architecture.
-
-Currently developing FinBudget, an independent personal finance and budget management system.
-
-## Tech Stack
-
-- **Languages:** C#, JavaScript, TypeScript, SQL
-- **Backend:** .NET, ASP.NET Core, REST APIs, Node.js, Express.js
-- **Databases:** PostgreSQL, Microsoft SQL Server
-- **Frontend:** React, Next.js, Tailwind CSS
-- **Mobile:** Flutter
-- **Testing:** xUnit, API Testing
-- **Version Control:** Git, GitHub
-
-## Main Project
+## Highlights
 
 ### [FinBudget](https://github.com/furkanpatr/PersonalFinanceTracker)
 
-Personal Finance and Budget Management System
+A personal finance and budget management system featuring income and expense tracking, recurring payments, financial reporting, JWT authentication, and automated integration testing.
 
-- Income and expense tracking
-- Budget management and recurring payments
-- Financial reporting
-- JWT-based authentication and user-level data isolation
-- Database migrations and automated integration testing
-- Docker-based development environment
-
-**Technologies:** C#, .NET, ASP.NET Core, PostgreSQL, JWT, xUnit, Docker.
+**Stack:** C#, ASP.NET Core, PostgreSQL, JWT, xUnit, Docker.
 
 **Status:** In development.
 
@@ -46,6 +25,10 @@ Completed as part of the Software Persona & TNC Group Professional Development P
 | [BOOKTRACKER](https://github.com/furkanpatr/book-tracker) | Book Tracking Web Application | React, JavaScript |
 | [MİNİKATALOG](https://github.com/furkanpatr/mini-katalog) | Mobile Product Catalog | Flutter, Dart |
 
-## Connect
+## Technical Skills
 
-- [LinkedIn](https://linkedin.com/in/furkan-patir)
+- **Languages:** C#, JavaScript, TypeScript, SQL
+- **Backend:** .NET, ASP.NET Core, REST APIs, Node.js, Express.js
+- **Databases:** PostgreSQL, Microsoft SQL Server
+- **Frontend & Mobile:** React, Next.js, Tailwind CSS, Flutter
+- **Testing & Tools:** xUnit, API Testing, Git, GitHub
