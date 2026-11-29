@@ -6,11 +6,11 @@ Software Engineering graduate from Fırat University, focused on .NET, backend d
 
 ## Highlights
 
-### [FinBudget](https://github.com/furkanpatr/PersonalFinanceTracker)
+### [FinBudget](https://github.com/furkanpatr/FinBudget)
 
-A personal finance and budget management system featuring income and expense tracking, recurring payments, financial reporting, JWT authentication, and automated integration testing.
+A personal finance and budget management system featuring income and expense tracking, recurring payments, financial reporting, JWT authentication, automated integration testing, and continuous integration with GitHub Actions.
 
-**Stack:** C#, ASP.NET Core, PostgreSQL, JWT, xUnit, Docker.
+**Stack:** C#, ASP.NET Core, PostgreSQL, JWT, xUnit, Docker, GitHub Actions.
 
 **Status:** In development.
 
