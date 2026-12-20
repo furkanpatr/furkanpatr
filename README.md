@@ -1,8 +1,19 @@
-# Furkan Patır
+<p align="center">
+  <img src="assets/furkan-profile-hero.jpg" width="100%" alt="Furkan Patır — Software Engineer">
+</p>
 
-I build .NET APIs and web applications. My main interests are backend architecture and relational database design.
+<p align="center">
+  <img src="assets/focus.svg" width="490" alt="Backend development with .NET, REST APIs and PostgreSQL">
+</p>
 
-I graduated from Fırat University with a degree in Software Engineering. [Connect on LinkedIn](https://linkedin.com/in/furkan-patir)
+<p align="center">
+  I’m Furkan, a Software Engineering graduate from Fırat University.<br>
+  I build web apps and APIs, from personal budgeting tools to offline image editors.
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/furkan-patir"><img src="assets/linkedin.svg" width="136" height="32" alt="Connect with Furkan on LinkedIn"></a>
+</p>
 
 ## 🚀 Featured Projects
 

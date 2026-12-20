@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="48" viewBox="0 0 490 48" role="img" aria-labelledby="title">
+  <title id="title">Backend development with .NET · REST APIs with ASP.NET Core · Database design with PostgreSQL</title>
+  <style>
+    text { font: 600 21px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #13709c }
+    .first { opacity: 1 }
+    .second, .third { opacity: 0 }
+    .line { animation: rotateLine 12s ease-in-out infinite }
+    .second { animation-delay: 4s }
+    .third { animation-delay: 8s }
+    .cursor { fill: #109c99; animation: blink 1.2s steps(2,end) infinite }
+    @keyframes rotateLine {
+      0% { opacity: 0; transform: translateY(6px) }
+      4%,29% { opacity: 1; transform: translateY(0) }
+      33.33%,100% { opacity: 0; transform: translateY(-6px) }
+    }
+    @keyframes blink { 50% { opacity: .3 } }
+    @media (prefers-color-scheme: dark) { text { fill: #7dd3fc } .cursor { fill: #5eead4 } }
+    @media (prefers-reduced-motion: reduce) {
+      .line, .cursor { animation: none }
+      .first { opacity: 1 }
+    }
+  </style>
+  <text class="line first" x="245" y="31" text-anchor="middle">Backend development with .NET<tspan class="cursor">_</tspan></text>
+  <text class="line second" x="245" y="31" text-anchor="middle">REST APIs with ASP.NET Core<tspan class="cursor">_</tspan></text>
+  <text class="line third" x="245" y="31" text-anchor="middle">Database design with PostgreSQL<tspan class="cursor">_</tspan></text>
+</svg>
