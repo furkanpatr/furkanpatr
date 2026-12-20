@@ -4,19 +4,37 @@ I build .NET APIs and web applications. My main interests are backend architectu
 
 I graduated from Fırat University with a degree in Software Engineering. [Connect on LinkedIn](https://linkedin.com/in/furkan-patir)
 
-## Featured projects
+## 🚀 Featured Projects
 
-### [FinBudget](https://github.com/furkanpatr/FinBudget)
+### 💰 [FinBudget](https://github.com/furkanpatr/FinBudget)
 
-A personal budgeting app for tracking income, expenses, installments, and upcoming payments. You can self-host it with ASP.NET Core and PostgreSQL or use the device edition to keep your records in an encrypted vault in your browser.
+**Open-source personal budgeting app** for tracking monthly spending and upcoming bills.
 
-[Setup guide](https://github.com/furkanpatr/FinBudget/blob/main/docs/setup.md) · [API docs](https://github.com/furkanpatr/FinBudget/blob/main/docs/api.md) · [Device edition](https://github.com/furkanpatr/FinBudget/blob/main/docs/device.md)
+![C#](https://img.shields.io/badge/C%23-68217A?style=flat) ![.NET 10](https://img.shields.io/badge/.NET%2010-512BD4?style=flat&logo=dotnet&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-086DD7?style=flat&logo=docker&logoColor=white) ![xUnit](https://img.shields.io/badge/xUnit-38516B?style=flat)
 
-### [InkTrace](https://github.com/furkanpatr/InkTrace)
+- Track income, expenses and installments against monthly budgets.
+- Schedule recurring payments and review spending by category.
+- Self-host with PostgreSQL or work offline with an encrypted browser vault.
 
-Turn a photo into a tattoo stencil directly in your browser. Image processing stays on your device, and the downloaded app works offline.
+[Repository](https://github.com/furkanpatr/FinBudget) · [Setup guide](https://github.com/furkanpatr/FinBudget/blob/main/docs/setup.md) · [API docs](https://github.com/furkanpatr/FinBudget/blob/main/docs/api.md) · [Device edition](https://github.com/furkanpatr/FinBudget/blob/main/docs/device.md)
 
-[Try the live demo](https://furkanpatr.github.io/InkTrace/)
+![FinBudget demo dashboard showing monthly totals, transactions and installment details](assets/finbudget-dashboard.jpg)
+
+---
+
+### 🎨 [InkTrace](https://github.com/furkanpatr/InkTrace)
+
+**Offline tattoo stencil editor** that turns photos into printable line art in your browser.
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-26374A?style=flat&logo=onnx&logoColor=white) ![WebAssembly](https://img.shields.io/badge/WebAssembly-5748CF?style=flat&logo=webassembly&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-C43C20?style=flat&logo=swift&logoColor=white)
+
+- Detect edges on your device with the TEED model.
+- Compare the stencil with the original photo and refine individual lines by hand.
+- Export PNG or SVG files, or print a design at scale across multiple A4 sheets.
+
+[Repository](https://github.com/furkanpatr/InkTrace) · [Live demo](https://furkanpatr.github.io/InkTrace/) · [iOS simulator project](https://github.com/furkanpatr/InkTrace/blob/main/ios/README.md)
+
+![InkTrace comparing the original cat photo with its stencil in the editor](assets/inktrace-editor.jpg)
 
 ## Training projects
 
