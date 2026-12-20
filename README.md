@@ -47,9 +47,20 @@ I built these projects during the Software Persona & TNC Group Professional Deve
 | [Book Tracker](https://github.com/furkanpatr/book-tracker) | Reading list that saves progress in the browser | React, JavaScript |
 | [Mini Katalog](https://github.com/furkanpatr/mini-katalog) | Mobile catalog with product search, price sorting, and a shopping cart | Flutter, Dart |
 
-## Technical skills
+## Technical Skills
 
-- **Backend** · C#, .NET, ASP.NET Core, REST APIs, Node.js, Express.js
-- **Data** · SQL, PostgreSQL, Microsoft SQL Server
-- **Web and mobile** · JavaScript, TypeScript, React, Next.js, Tailwind CSS, Flutter, Dart
-- **Testing and delivery** · xUnit, API testing, Git, Docker, GitHub Actions
+**Backend**
+
+![C#](https://img.shields.io/badge/C%23-68217A?style=flat) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-462481?style=flat&logo=dotnet&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-08696D?style=flat) ![Node.js](https://img.shields.io/badge/Node.js-357A38?style=flat&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-24292F?style=flat&logo=express&logoColor=white)
+
+**Data**
+
+![SQL](https://img.shields.io/badge/SQL-285471?style=flat) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white) ![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-A4262C?style=flat)
+
+**Web and mobile**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-075985?style=flat&logo=tailwindcss&logoColor=67E8F9) ![Flutter](https://img.shields.io/badge/Flutter-075B9D?style=flat&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+
+**Testing and delivery**
+
+![xUnit](https://img.shields.io/badge/xUnit-38516B?style=flat) ![API testing](https://img.shields.io/badge/API%20testing-08696D?style=flat) ![Git](https://img.shields.io/badge/Git-C43921?style=flat&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-086DD7?style=flat&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-175FC2?style=flat&logo=githubactions&logoColor=white)
