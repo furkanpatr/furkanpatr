@@ -8,7 +8,7 @@
 
 <p align="center">
   I’m Furkan, a Software Engineering graduate from Fırat University.<br>
-  I build web apps and APIs, from personal budgeting tools to offline image editors.
+  I build web applications and APIs.
 </p>
 
 <p align="center">
