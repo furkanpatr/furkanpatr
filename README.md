@@ -1,34 +1,37 @@
 # Furkan Patır
 
-Software Engineering graduate from Fırat University, focused on .NET, backend development, relational databases, and software architecture.
+I build .NET APIs and web applications. My main interests are backend architecture and relational database design.
 
-[LinkedIn](https://linkedin.com/in/furkan-patir)
+I graduated from Fırat University with a degree in Software Engineering. [Connect on LinkedIn](https://linkedin.com/in/furkan-patir)
 
-## Highlights
+## Featured projects
 
 ### [FinBudget](https://github.com/furkanpatr/FinBudget)
 
-A personal finance and budget management system featuring income and expense tracking, recurring payments, financial reporting, JWT authentication, automated integration testing, and continuous integration with GitHub Actions.
+A personal budgeting app for tracking income, expenses, installments, and upcoming payments. You can self-host it with ASP.NET Core and PostgreSQL or use the device edition to keep your records in an encrypted vault in your browser.
 
-**Stack:** C#, ASP.NET Core, PostgreSQL, JWT, xUnit, Docker, GitHub Actions.
+[Setup guide](https://github.com/furkanpatr/FinBudget/blob/main/docs/setup.md) · [API docs](https://github.com/furkanpatr/FinBudget/blob/main/docs/api.md) · [Device edition](https://github.com/furkanpatr/FinBudget/blob/main/docs/device.md)
 
-**Status:** In development.
+### [InkTrace](https://github.com/furkanpatr/InkTrace)
 
-## Training Projects
+Turn a photo into a tattoo stencil directly in your browser. Image processing stays on your device, and the downloaded app works offline.
 
-Completed as part of the Software Persona & TNC Group Professional Development Program.
+[Try the live demo](https://furkanpatr.github.io/InkTrace/)
 
-| Project | Description | Technologies |
+## Training projects
+
+I built these projects during the Software Persona & TNC Group Professional Development Program.
+
+| Project | What I built | Technologies |
 | --- | --- | --- |
-| [TASKFLOW](https://github.com/furkanpatr/taskflow) | Task Management REST API | Node.js, Express.js |
-| [NOVASTORE](https://github.com/furkanpatr/NovaStore) | E-Commerce Database System | SQL Server, T-SQL |
-| [BOOKTRACKER](https://github.com/furkanpatr/book-tracker) | Book Tracking Web Application | React, JavaScript |
-| [MİNİKATALOG](https://github.com/furkanpatr/mini-katalog) | Mobile Product Catalog | Flutter, Dart |
+| [TaskFlow](https://github.com/furkanpatr/taskflow) | REST API for assigning tasks and filtering them by status and priority | Node.js, Express.js |
+| [NovaStore](https://github.com/furkanpatr/NovaStore) | Relational database for an online store | SQL Server, T-SQL |
+| [Book Tracker](https://github.com/furkanpatr/book-tracker) | Reading list that saves progress in the browser | React, JavaScript |
+| [Mini Katalog](https://github.com/furkanpatr/mini-katalog) | Mobile catalog with product search, price sorting, and a shopping cart | Flutter, Dart |
 
-## Technical Skills
+## Technical skills
 
-- **Languages:** C#, JavaScript, TypeScript, SQL
-- **Backend:** .NET, ASP.NET Core, REST APIs, Node.js, Express.js
-- **Databases:** PostgreSQL, Microsoft SQL Server
-- **Frontend & Mobile:** React, Next.js, Tailwind CSS, Flutter
-- **Testing & Tools:** xUnit, API Testing, Git, GitHub
+- **Backend** · C#, .NET, ASP.NET Core, REST APIs, Node.js, Express.js
+- **Data** · SQL, PostgreSQL, Microsoft SQL Server
+- **Web and mobile** · JavaScript, TypeScript, React, Next.js, Tailwind CSS, Flutter, Dart
+- **Testing and delivery** · xUnit, API testing, Git, Docker, GitHub Actions
