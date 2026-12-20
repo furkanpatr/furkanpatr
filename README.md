@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/furkan-profile-hero.jpg" width="100%" alt="Furkan Patır — Software Engineer">
+  <img src="assets/furkan-profile-hero-4x1.svg" width="100%" alt="Furkan Patır — Software Engineer">
 </p>
 
 <p align="center">
