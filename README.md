@@ -42,10 +42,10 @@ I built these projects during the Software Persona & TNC Group Professional Deve
 
 | Project | What I built | Technologies |
 | --- | --- | --- |
-| [TaskFlow](https://github.com/furkanpatr/taskflow) | REST API for assigning tasks and filtering them by status and priority | Node.js, Express.js |
-| [NovaStore](https://github.com/furkanpatr/NovaStore) | Relational database for an online store | SQL Server, T-SQL |
-| [Book Tracker](https://github.com/furkanpatr/book-tracker) | Reading list that saves progress in the browser | React, JavaScript |
-| [Mini Katalog](https://github.com/furkanpatr/mini-katalog) | Mobile catalog with product search, price sorting, and a shopping cart | Flutter, Dart |
+| [TaskFlow](https://github.com/furkanpatr/taskflow) | REST API for assigning tasks and filtering them by status and priority | ![Node.js](https://img.shields.io/badge/Node.js-357A38?style=flat&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-24292F?style=flat&logo=express&logoColor=white) |
+| [NovaStore](https://github.com/furkanpatr/NovaStore) | Relational database for an online store | ![SQL Server](https://img.shields.io/badge/SQL%20Server-A4262C?style=flat) ![T-SQL](https://img.shields.io/badge/T--SQL-285471?style=flat) |
+| [Book Tracker](https://github.com/furkanpatr/book-tracker) | Reading list that saves progress in the browser | ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) |
+| [Mini Katalog](https://github.com/furkanpatr/mini-katalog) | Mobile catalog with product search, price sorting, and a shopping cart | ![Flutter](https://img.shields.io/badge/Flutter-075B9D?style=flat&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white) |
 
 ## Technical Skills
 
